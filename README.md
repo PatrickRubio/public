@@ -39,7 +39,7 @@ This is the official code repository for the wedding website of myself and my wi
   git clone https://github.com/PatrickRubio/public.git
   cd WeddingWebsite
   ```
-- Open `index.html` in your browser using Visual Studio Code or any code editor
+- Open `index.html` in your browser using any code editor
 - Note: Some backend functionality like form submission requires AWS backend services to be active
 
 ---
